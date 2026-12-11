@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caesarhacks"
+version = "0.1.0"
+description = "Blind-operation MCP isolation layer for authorized red-team engagements"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "operator" }]
+dependencies = []
+
+[project.scripts]
+caesarhacks = "caesarhacks.cli:main"
+
+[tool.setuptools]
+packages = ["caesarhacks"]

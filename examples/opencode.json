@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "caesarhacks": {
+      "type": "local",
+      "command": [
+        "python",
+        "-m",
+        "caesarhacks",
+        "serve",
+        "--config",
+        "C:/Hacking/caesarhacks/engagement.json"
+      ],
+      "enabled": true
+    }
+  }
+}

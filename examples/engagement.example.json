@@ -1,0 +1,32 @@
+{
+  "name": "acme-internal-lab",
+  "client": "Acme",
+  "authorized_by": "Jane Doe - signed SOW #123",
+  "valid_from": "2026-12-01",
+  "valid_until": "2026-12-31",
+  "allow_cidrs": ["10.10.10.0/24"],
+  "allow_hosts": [],
+  "deny_cidrs": ["10.10.10.1/32"],
+  "allow_ports": [22, 80, 443, 8080],
+  "scan_ports": [22, 80, 443, 8080],
+  "exec_allowlist": ["nmap", "curl", "dig", "openssl"],
+  "runner": {
+    "type": "ssh",
+    "host": "kali.lab.local",
+    "user": "operator",
+    "port": 22,
+    "identity": "C:/Users/acer/.ssh/id_ed25519"
+  },
+  "limits": {
+    "max_actions_per_minute": 30,
+    "max_total_actions": 500,
+    "max_output_bytes": 65536,
+    "max_command_seconds": 60,
+    "scan_max_hosts": 256,
+    "max_targets": 256,
+    "max_probes_per_scan": 20000,
+    "max_ports_per_scan": 2048
+  },
+  "virtual_net": "172.30.0.0/16",
+  "state_dir": "state"
+}
